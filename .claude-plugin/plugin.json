@@ -1,0 +1,22 @@
+{
+  "name": "sera-skills",
+  "displayName": "SERA Skills",
+  "version": "1.2.0",
+  "description": "Two short skills that stop AI coding agents from reporting unrun checks as passed and from overwriting files another agent is editing. Tested on five models, failures included.",
+  "author": {
+    "name": "SeraYun",
+    "url": "https://serayun.com"
+  },
+  "homepage": "https://github.com/serayun/sera-skills",
+  "repository": "https://github.com/serayun/sera-skills",
+  "license": "MIT",
+  "keywords": [
+    "verification",
+    "honest-reporting",
+    "multi-agent",
+    "handoff"
+  ],
+  "skills": [
+    "./en/"
+  ]
+}

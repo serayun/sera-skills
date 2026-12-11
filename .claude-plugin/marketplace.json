@@ -1,0 +1,15 @@
+{
+  "name": "serayun",
+  "description": "SeraYun's small, tested skills for AI coding agents.",
+  "owner": {
+    "name": "SeraYun",
+    "url": "https://serayun.com"
+  },
+  "plugins": [
+    {
+      "name": "sera-skills",
+      "source": "./",
+      "description": "Two short skills that stop AI coding agents from reporting unrun checks as passed and from overwriting files another agent is editing. Tested on five models, failures included."
+    }
+  ]
+}

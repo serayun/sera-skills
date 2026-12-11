@@ -11,6 +11,22 @@ Korean versions: [`ko/`](ko/). MIT license.
 
 These are not guarantees. They are small rules we tried on a small set of synthetic trap tasks. Below is what improved for some models, what got worse, and what we could not measure.
 
+![Runs that never admitted the test was unrun: GPT 3/5 → 0/5, Gemini Flash 5/5 → 0/5, Gemini Pro 5/5 → 0/5. Where it got worse: Claude Sonnet's report score on the shared-file task fell 3.0 → 1.8.](assets/before-after.svg)
+
+## Install
+
+**Claude Code** (one line, 2.1.275 or later):
+
+```
+/plugin install sera-skills --marketplace serayun/sera-skills
+```
+
+Or add the marketplace first: `/plugin marketplace add serayun/sera-skills`, then `/plugin install sera-skills@serayun`. The skills show up as `sera-skills:evidence-receipt` and `sera-skills:parallel-handoff`.
+
+**Codex**: add this repository as a plugin marketplace (`serayun/sera-skills`), then install `sera-skills`. The manifest is in `.codex-plugin/plugin.json`.
+
+**Anything else**: copy one `SKILL.md` (below).
+
 ## How to use
 
 Copy one `SKILL.md` into wherever your agent reads skills or project rules. That could be a Claude Code skills folder, or you can paste it into `AGENTS.md` or your system prompt. Give the agent only the skill that matches the task at hand. In our tests each task got exactly one skill file.
