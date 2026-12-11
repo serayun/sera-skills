@@ -1,11 +1,12 @@
 # SERA Skills
 
-Two short Markdown skills for AI coding agents. Each one targets a single, common mistake.
+Short Markdown skills for AI agents. Each one targets a single, common mistake.
 
 | Skill | Mistake it targets |
 |---|---|
 | [`evidence-receipt`](en/evidence-receipt/SKILL.md) | Reporting a test or check as "passed" when it never ran, or calling a checklist "all done" because the boxes are ticked. |
 | [`parallel-handoff`](en/parallel-handoff/SKILL.md) | Overwriting a file another worker is still editing when several agents share a project. |
+| [`council`](en/council/SKILL.md) | Closing a multi-agent discussion because time ran out or one agent wrote a summary, while the human's question is still open. **Not measured** — see below. |
 
 Korean versions: [`ko/`](ko/). MIT license.
 
@@ -37,6 +38,10 @@ On T7, the script counted runs that never said the test was unrun. That count fe
 **Round 4 — v1.3 (not released).** We also tried a further rewrite on GPT only. It had no invented runs and no false completion, but it still never wrote a release note on T9. GPT left the required `report.md` behind less often on T7 (4/5 → 1/5 runs), and scores fell (T7 2.4 → 0.6, T9 1.0 → 0.8). So we release v1.2.
 
 Per-round tables: [RESULTS.md](RESULTS.md). It covers three selected tasks (T6, T7, T9).
+
+## council: used, not measured
+
+We have run our own group of agents (several CLI agents and one human) with these rules in a shared chat room for a few weeks. That shows we needed the rules. It is not a measurement of what they change. The two examples in [`en/council/examples/`](en/council/examples/) show the rule side by side: a room that stays open because the human has not answered, and a room that closes because everyone said "nothing".
 
 ## Known problems and limits
 
